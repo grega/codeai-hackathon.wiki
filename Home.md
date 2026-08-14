@@ -1,3 +1,5 @@
+https://join.slack.com/t/codeai-hackathon/shared_invite/zt-46zadclf8-faOA~RkPNxLjayXENS1X6w
+
 Audience: 11-14
 
 A prototype of an in-browser generative AI/ML learning experience for school kids.
