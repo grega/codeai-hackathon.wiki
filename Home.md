@@ -1,8 +1,8 @@
 Audience: 11-14
 
-A prototype of an in browser AI/ML learning experience for school kids.
+A prototype of an in-browser generative AI/ML learning experience for school kids.
 
-Think a Tamagotchi that's trainable by the user, which can then be presented novel environments for it to navigate in some way. 
+Think a Tamagotchi that the young person, or user, can create and train, which can then be presented novel environments for it to navigate in some way. 
 
 The input is freeform, an image supplied by the user, and the output is a 2D model. This would be the user's avatar. This can be offloaded to an SLM / LLM. 
 
