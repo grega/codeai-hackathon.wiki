@@ -15,3 +15,7 @@ Phases:
 3. Now we can send items to a reinforcement model: 1 neutral pose and 2. desired pose
 4. Desired pose is given a reward function, points awarded for a pose which is close / the same as the desired one. This needs to be visualised as a learning activity.
 
+For reference, we can start with @cindyloo's animation pipeline <a href="https://github.com/cindyloo/generative-ai-server">here</a>
+
+We can also reference Faraz Faraqi's paper on InstructMesh <a href="https://groups.csail.mit.edu/hcie/files/research-projects/xspine/xspine.pdf">here</a>.
+
