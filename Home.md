@@ -17,5 +17,5 @@ Phases:
 
 For reference, we can start with @cindyloo's animation pipeline <a href="https://github.com/cindyloo/generative-ai-server">here</a>
 
-We can also reference Faraz Faraqi's paper on InstructMesh <a href="[https://groups.csail.mit.edu/hcie/files/research-projects/xspine/xspine.pdf"](https://www.dropbox.com/scl/fi/h78q5yxyl1avtpwk8fs8t/instructmesh_paper.pdf?rlkey=h3wc1ag4fcswxzvgn4e5vbfeq&st=tcfujr3v&dl=0)>here</a>.
+We can also reference Faraz Faraqi's paper on InstructMesh <a href="https://groups.csail.mit.edu/hcie/files/research-projects/xspine/xspine.pdf">here</a>.
 
