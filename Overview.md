@@ -1,4 +1,6 @@
-I'm creating a prototype of an in browser AI/ML learning experience for school kids.
+Audience: 11-14
+
+A prototype of an in browser AI/ML learning experience for school kids.
 
 Think a Tamagotchi that's trainable by the user, which can then be presented novel environments for it to navigate in some way. 
 
